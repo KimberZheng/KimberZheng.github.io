@@ -390,6 +390,21 @@ window.travelRecords = [
     "photos": []
   },
   {
+    "id": "stop-39",
+    "name": "合肥",
+    "location": "安徽 · 合肥",
+    "date": "2026年6月",
+    "countries": [
+      "CN"
+    ],
+    "coords": [
+      117.283042,
+      31.86119
+    ],
+    "memory": "",
+    "photos": []
+  },
+  {
     "id": "stop-26",
     "name": "世界公园",
     "location": "北京 · 世界公园",

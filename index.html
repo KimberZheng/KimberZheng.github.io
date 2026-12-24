@@ -1,317 +1,58 @@
-<!DOCTYPE html>
-
-<html lang="zh-CN">
-    <head>
-	<meta name="generator" content="Hugo 0.152.2">
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="format-detection" content="telephone=no"/>
-
-    <script>
-    (function () {
-        var saved = null;
-        try { saved = localStorage.getItem('theme'); } catch (e) {}
-        var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-        document.documentElement.setAttribute('data-theme', theme);
-    })();
-    </script>
-
-    <title>Kimber&#39;s Wonderland</title>
-    
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-    <link rel="manifest" href="/manifest.json">
-    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#A33A29">
-    <meta name="theme-color" content="#F5EFE0" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#201B14" media="(prefers-color-scheme: dark)">
-
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Sans+SC:wght@500;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-    <noscript>
-      <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Noto+Sans+SC:wght@500;700;900&display=swap" rel="stylesheet">
-    </noscript>
-
-    
-    
-    <link rel="stylesheet" href="/css/main.min.26c2a20057c82652bb9bb7adaedb9e81be240e3c4ff8eec06fd2421dc067282d.css"/>
-
-    
-    
-    <link rel="stylesheet" href="/css/sepia.min.e7b01e282317ef98358ed4d3582d4edacceb7817002541724b4180f8610b39a6.css"/>
-
-    
-    <link rel="alternate" type="application/rss+xml" href="https://kimberzheng.github.io/index.xml" title="Kimber's Wonderland" />
-    </head>
-
-    <body>
-        <nav>
-  <header>
-    <div class="site-title">
-        <a href="/">Kimber&#39;s Wonderland</a>
-    </div>
-    <div class="dateline" id="dateline"></div>
-    <script>
-    (function () {
-        var el = document.getElementById('dateline');
-        if (!el) return;
-        var d = new Date();
-        el.textContent = d.getFullYear() + '年' + (d.getMonth() + 1) + '月' + d.getDate() + '日';
-    })();
-    </script>
-    <button class="theme-toggle" type="button" aria-label="切换深色 / 浅色模式" title="切换深色 / 浅色模式">
-        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
-    </button>
-    <script>
-    (function () {
-        var btn = document.querySelector('.theme-toggle');
-        if (!btn) return;
-        btn.addEventListener('click', function () {
-            var current = document.documentElement.getAttribute('data-theme');
-            var next = current === 'dark' ? 'light' : 'dark';
-            document.documentElement.setAttribute('data-theme', next);
-            try { localStorage.setItem('theme', next); } catch (e) {}
-        });
-    })();
-    </script>
-</header>
-
-  <div class="nav-menu">
-  
-    <a class="color-link nav-link" href="/tags/">目录</a>
-  
-  </div>
-  <footer class="footer">
-	<div class="social-icons">
-        
-    <a class="social-icon" href="mailto:kimber_zheng@163.com" target="_blank" rel="noopener" title="Email">
-        <svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" fill="#ABABAB" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink">
-            <path d="M25.2794292,5.59128519 L14,16.8707144 L2.72057081,5.59128519 C3.06733103,5.30237414 3.51336915,5.12857603 4,5.12857603 L24,5.12857603 C24.4866308,5.12857603 24.932669,5.30237414 25.2794292,5.59128519 Z M25.9956978,6.99633695 C25.998551,7.04004843 26,7.08414302 26,7.12857603 L26,20.871424 C26,21.0798433 25.9681197,21.2808166 25.9089697,21.4697335 L18.7156355,14.2763993 L25.9956978,6.99633695 Z M24.9498374,22.6319215 C24.6672737,22.7846939 24.3437653,22.871424 24,22.871424 L4,22.871424 C3.5268522,22.871424 3.09207889,22.7071233 2.74962118,22.432463 L10.0950247,15.0870594 L13.9848068,18.9768415 L14.1878486,18.7737996 L14.2030419,18.7889929 L17.6549753,15.3370594 L24.9498374,22.6319215 Z M2.00810114,21.0526627 C2.00273908,20.9929669 2,20.9325153 2,20.871424 L2,7.12857603 C2,7.08414302 2.00144896,7.04004843 2.00430222,6.99633695 L9.03436454,14.0263993 L2.00810114,21.0526627 Z"></path>
-        </svg>
-    </a>
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-    
-    
-    <a class="social-icon" href="https://github.com/KimberZheng" target="_blank" rel="noopener" title="GitHub">
-        <svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" fill="#ABABAB" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink">
-            <path d="M13.9988029,1.32087331 C6.82105037,1.32087331 1,7.14112562 1,14.3212723 C1,20.0649109 4.72454649,24.9370678 9.89038951,26.6560892 C10.5408085,26.7757983 10.7778323,26.374374 10.7778323,26.0296121 C10.7778323,25.7215609 10.7666595,24.9035493 10.760275,23.8189856 C7.14426471,24.6042767 6.38131925,22.0760223 6.38131925,22.0760223 C5.78995672,20.5740732 4.93762853,20.1742451 4.93762853,20.1742451 C3.75729765,19.3682044 5.02701126,19.3841656 5.02701126,19.3841656 C6.33183953,19.4759425 7.01817121,20.7241085 7.01817121,20.7241085 C8.17775254,22.7104801 10.0611744,22.1366749 10.8017741,21.8038838 C10.919887,20.9643246 11.2558703,20.3913175 11.6269683,20.066507 C8.74038491,19.7385043 5.70536235,18.6228163 5.70536235,13.6413251 C5.70536235,12.2223743 6.21213051,11.0611968 7.04370914,10.1530044 C6.90963504,9.82420367 6.46351945,8.50181809 7.17139875,6.71256734 C7.17139875,6.71256734 8.26234691,6.36301702 10.7459099,8.04532771 C11.78259,7.75642995 12.8950858,7.61277914 14.000399,7.60719272 C15.1049142,7.61277914 16.2166119,7.75642995 17.2548881,8.04532771 C19.736855,6.36301702 20.8262071,6.71256734 20.8262071,6.71256734 C21.5356825,8.50181809 21.0895669,9.82420367 20.9562909,10.1530044 C21.7894656,11.0611968 22.2922435,12.2223743 22.2922435,13.6413251 C22.2922435,18.6355852 19.2524325,19.734514 16.3570705,20.0561322 C16.8231376,20.4575564 17.2389269,21.2508282 17.2389269,22.4638795 C17.2389269,24.2012564 17.2229657,25.603448 17.2229657,26.0296121 C17.2229657,26.3775663 17.4575954,26.7821827 18.116793,26.6552912 C23.2786458,24.9322794 27,20.0633148 27,14.3212723 C27,7.14112562 21.1789496,1.32087331 13.9988029,1.32087331"></path>
-        </svg>
-    </a>
-    
-
-    
-    
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-</div>
-
-
-
-	<script src="https://kimberzheng.github.io/js/main.min.a7205ef73b078c8daed6fe1b0826e8ba229ffabbb69d299d9446cf41f2c7d8aa.js" integrity="sha256-pyBe9zsHjI2u1v4bCCbouiKf+ru2nSmdlEbPQfLH2Ko=" crossorigin="anonymous"></script>
-</footer>
-
-</nav>
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kimber&apos;s Wonderland · 书架</title>
+<link rel="alternate" type="application/rss+xml" href="/index.xml">
+<style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 32% 25%,#fcfaf4,transparent 66%),#eeeae1;color:#3e403a;font-family:Georgia,'Songti SC',SimSun,'Noto Serif CJK SC',serif;min-height:100svh;display:flex;flex-direction:column}
+a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid #745536;outline-offset:5px}
+header,footer{width:min(86%,1100px);margin:auto;display:flex;align-items:center;justify-content:space-between}
+header{padding:32px 0;border-bottom:1px solid #54473230;font-size:clamp(19px,3vw,29px);letter-spacing:-.04em}
+nav,footer{font:13px Arial,sans-serif;letter-spacing:.05em;color:#606659}
+nav a+a,footer a+a{margin-left:22px}nav a:hover,footer a:hover,.back:hover{text-decoration:underline}
+footer{padding:24px 0;border-top:1px solid #54473230;font-size:12px}
+main{flex:1;display:grid;place-items:center}
+#shelf{text-align:center;padding:50px 0;width:100%;font-size:min(1.28vw,1.42vh,11px)}
+h1{font-weight:500}#shelf h1{letter-spacing:.32em;text-indent:.32em;font-size:26px;margin:0 0 10px}
+.label{font:11px Georgia;letter-spacing:.32em;text-indent:.32em;color:#776f60}
+.scene{display:flex;align-items:flex-end;justify-content:center;margin:5em auto 0;position:relative;width:66em;padding-right:6em}
+.book{display:flex;flex-direction:column;align-items:center;position:relative;background:linear-gradient(90deg,#0004,transparent 5%,#fff2 15%,transparent 48%,#0001 85%,#0005),var(--c);color:#fff6e1;width:8.8em;height:37em;box-shadow:inset 0 2px 2px #fff4,inset 0 -3px 3px #0003,5px 0 11px #41332624;border-radius:.65em .65em .3em .3em;}
+.modern{--c:#536977}.physics{--c:#697564}.essays{--c:#986f64}
+.book.physics{height:34.5em;width:8.2em}.book.essays{height:30em;width:7em;transform:rotate(-9deg);transform-origin:bottom left;margin-left:4.7em}
+.book:before{content:"";position:absolute;inset:1.45em .65em;border-block:.4em double #e1cda0}
+.book:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#fff1 0 1px,transparent 1px 3px),repeating-linear-gradient(#0001 0 1px,transparent 1px 3px);opacity:.6;border-radius:inherit}
+.book span{writing-mode:vertical-rl;text-orientation:upright;font-size:1.95em;font-weight:600;letter-spacing:.15em;margin-top:2.1em;text-shadow:0 1px 2px #0003}
+.book svg{width:3.2em;margin-top:auto;color:#f4deb1}.book small{font-size:1.35em;margin:1em 0 2em;color:#f4deb1}
+.book:hover,.book:focus-visible{translate:0 -1em;box-shadow:0 12px 18px #39241338;z-index:1}
+.book{transition:translate .25s,box-shadow .25s}
+.plant{position:absolute;right:2em;width:18em;bottom:0;filter:drop-shadow(5px 3px 3px #45382a15)}
+.wood{height:1.6em;width:68em;margin:auto;background:repeating-linear-gradient(1deg,#5837190c 0 1px,transparent 1px 4px),linear-gradient(#d0b99e 18%,#b19a80 25%,#c7ae93 80%,#9b8269);border-radius:3px;box-shadow:0 1.3em 1.8em -.6em #56432d57,0 .3em .5em #59412424}
+.hint{margin:3.5em 0 0;font-size:13px;color:#746f62;letter-spacing:.16em}
+section{display:none;width:min(86vw,710px);padding:42px 0 65px}section:target{display:block}section:target~#shelf{display:none}
+.back{font-size:14px;color:var(--c)}section div{margin-top:42px;color:var(--c);letter-spacing:.16em;font-size:14px}
+section h1{font-size:clamp(25px,5vw,36px);margin:12px 0 30px}
+ol{margin:0;padding:0;list-style:none;border-top:2px solid var(--c)}li a{display:flex;gap:1em;align-items:baseline;padding:18px 0;border-bottom:1px solid #55473532;line-height:1.7;font-size:17px}
+i,b{color:var(--c);font-size:14px}b{margin-left:auto;white-space:nowrap;font:12px Arial,sans-serif}li a:hover span{color:var(--c);text-decoration:underline;text-underline-offset:5px}
+@media(max-width:760px){#shelf{font-size:min(2.07vw,10px)}.scene{width:50em;padding:0}.wood{width:46em}.plant{display:none}header,footer{width:90%}nav a+a{margin-left:12px}.book span{font-size:2.1em}.hint{margin-top:36px}li a{font-size:16px;gap:.65em}}
+@media(prefers-reduced-motion:reduce){.book{transition:none}}
+</style>
+<header><a href="#shelf">Kimber&apos;s Wonderland</a><nav><a href="#shelf">书架</a><a href="mailto:kimber_zheng@163.com">联系</a></nav></header>
+<main><section id="modern" class="modern"><a class="back" href="#shelf">← 返回书架</a><div>卷 Ⅰ　 /　 目录</div><h1>近代物理实验Ⅰ报告</h1><ol><li><a href="/modern-physics-1/HeNe激光放电条件.pdf"><i>01</i><span>HeNe激光放电条件</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/塞曼效应.pdf"><i>02</i><span>塞曼效应</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/康普顿散射.pdf"><i>03</i><span>康普顿散射</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/核磁共振实验报告.pdf"><i>04</i><span>核磁共振实验报告</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/磁光克尔效应.pdf"><i>05</i><span>磁光克尔效应</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/约瑟夫森效应实验报告.pdf"><i>06</i><span>约瑟夫森效应实验报告</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/非线性热对流斑图.pdf"><i>07</i><span>非线性热对流斑图</span><b>PDF ↗</b></a></li></ol></section><section id="physics" class="physics"><a class="back" href="#shelf">← 返回书架</a><div>卷 Ⅱ　 /　 目录</div><h1>普通物理实验报告</h1><ol><li><a href="/experiment/fano.pdf"><i>01</i><span>fano共振</span><b>PDF ↗</b></a></li><li><a href="/experiment/介质中声速的测量.pdf"><i>02</i><span>介质中声速的测量</span><b>PDF ↗</b></a></li><li><a href="/experiment/光源的时间相干性.pdf"><i>03</i><span>光源的时间相干性</span><b>PDF ↗</b></a></li><li><a href="/experiment/二〇二四年 10月 (2).pdf"><i>04</i><span>杨氏模量</span><b>PDF ↗</b></a></li><li><a href="/experiment/用示波器观测磁滞回线zr.pdf"><i>05</i><span>用示波器观测磁滞回线</span><b>PDF ↗</b></a></li><li><a href="/experiment/直流电桥.pdf"><i>06</i><span>直流电桥</span><b>PDF ↗</b></a></li><li><a href="/experiment/高温.pdf"><i>07</i><span>超导</span><b>PDF ↗</b></a></li><li><a href="/experiment/迈克尔逊干涉仪 实验报告.pdf"><i>08</i><span>迈克尔逊干涉仪</span><b>PDF ↗</b></a></li></ol></section><section id="essays" class="essays"><a class="back" href="#shelf">← 返回书架</a><div>卷 Ⅲ　 /　 目录</div><h1>随笔</h1><ol><li><a href="https://zhuanlan.zhihu.com/p/2086912364390237449"><i>01</i><span>狭义相对论的公式总结</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/2073002840767849440"><i>02</i><span>劳森判据入门</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/2035042714438386722"><i>03</i><span>超表面折叠透镜</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/2020161092060497057"><i>04</i><span>引力波的基本概念、测量技术（通俗易懂版）</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1983534036279387013"><i>05</i><span>自旋玻璃 与 帕里西的贡献（通俗易懂版）</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1978793830259110904"><i>06</i><span>AMSNet : 根据电路生成网表</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1978873889460347380"><i>07</i><span>环形振荡器：为何必须是三级及以上奇数级与非门？</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1971573506375410696"><i>08</i><span>静磁场中的镜像法</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1970805876618167471"><i>09</i><span>MPlib 构建Pybullet的panda失败 解决方法</span><b>知乎 ↗</b></a></li></ol></section>
+<div id="shelf"><h1>我的书架</h1><div class="label">BOOKSHELF</div>
+<div class="scene"><a class="book modern" href="#modern" aria-label="近代物理实验Ⅰ报告，7篇"><span>近代物理实验Ⅰ报告</span><svg viewBox="-21 -21 42 42" fill="none" stroke="currentColor" aria-hidden="true"><ellipse rx="18" ry="7"/><ellipse rx="18" ry="7" transform="rotate(60)"/><ellipse rx="18" ry="7" transform="rotate(-60)"/><circle r="2" fill="currentColor"/></svg><small>Ⅰ</small></a><a class="book physics" href="#physics" aria-label="普通物理实验报告，8篇"><span>普通物理实验报告</span><svg viewBox="-21 -21 42 42" fill="none" stroke="currentColor" aria-hidden="true"><path d="M-18 7L0 -15L16 12H-16L-18 7M-20 0L-6 -3L9 0L20 -5M9 0L20 2M9 0L19 8"/></svg><small>Ⅱ</small></a><a class="book essays" href="#essays" aria-label="随笔，9篇"><span>随笔</span><svg viewBox="-21 -21 42 42" fill="none" stroke="currentColor" aria-hidden="true"><path d="M-13 17Q-4 2 14 -16M-9 10Q-16 -10 15 -17Q13 0 7 2L1 2L4 4Q0 9 -9 10"/></svg><small>Ⅲ</small></a>
+<svg class="plant" viewBox="0 0 180 290" aria-hidden="true">
+<defs><linearGradient id="glaze"><stop stop-color="#b8aa95"/><stop offset=".25" stop-color="#e4dbca"/><stop offset=".6" stop-color="#d9cebb"/><stop offset="1" stop-color="#a79a84"/></linearGradient>
+<path id="leaf" d="M0 0Q-15 -23 3 -44Q12 -13 0 0"/></defs>
+<path d="M91 198Q89 102 34 55M92 192Q91 93 130 28M98 159Q119 113 157 106" stroke="#85785c" fill="none" stroke-width="2"/>
+<g fill="#85917c"><use href="#leaf" transform="translate(48 70) rotate(-30)"/><use href="#leaf" transform="translate(70 106) rotate(-64)"/><use href="#leaf" transform="translate(104 114) rotate(45)"/><use href="#leaf" transform="translate(120 50) rotate(24)"/><use href="#leaf" transform="translate(129 119) rotate(68)"/></g>
+<g fill="#a3ab95"><use href="#leaf" transform="translate(66 96) rotate(4)"/><use href="#leaf" transform="translate(113 74) rotate(-18)"/><use href="#leaf" transform="translate(87 157) rotate(-53)"/><use href="#leaf" transform="translate(139 114) rotate(28)"/></g>
+<path fill="url(#glaze)" d="M75 177H112C102 222 166 219 124 287Q94 293 63 287C24 221 85 222 75 177"/><ellipse cx="93.5" cy="177" rx="19" ry="2" fill="#978875"/></svg>
+</div><div class="wood"></div><p class="hint">轻点书脊，翻阅目录</p></div></main>
+<footer><span>© Kimber Zheng</span><span><a href="https://github.com/KimberZheng">GitHub</a><a href="/index.xml">RSS</a></span></footer>
 <script>
-(function () {
-    function fallbackCopy(text) {
-        var ta = document.createElement('textarea');
-        ta.value = text;
-        ta.setAttribute('readonly', '');
-        ta.style.position = 'fixed';
-        ta.style.opacity = '0';
-        document.body.appendChild(ta);
-        ta.select();
-        try { document.execCommand('copy'); } catch (e) {}
-        document.body.removeChild(ta);
-    }
-
-    document.addEventListener('click', function (e) {
-        var target = e.target;
-        var link = target && target.closest ? target.closest('a[href^="mailto:"]') : null;
-        if (!link) return;
-        e.preventDefault();
-
-        var email = link.getAttribute('href').replace(/^mailto:/i, '').trim();
-
-        var showToast = function () {
-            var toast = document.createElement('div');
-            toast.className = 'toast-copy';
-            toast.textContent = '已复制作者邮箱：' + email;
-            document.body.appendChild(toast);
-            void toast.offsetWidth;
-            toast.classList.add('show');
-            setTimeout(function () {
-                toast.classList.remove('show');
-                setTimeout(function () { if (toast.parentNode) toast.parentNode.removeChild(toast); }, 250);
-            }, 1800);
-        };
-
-        var copy = function (text) {
-            if (navigator.clipboard && navigator.clipboard.writeText) {
-                navigator.clipboard.writeText(text).then(showToast, function () {
-                    fallbackCopy(text);
-                    showToast();
-                });
-            } else {
-                fallbackCopy(text);
-                showToast();
-            }
-        };
-
-        copy(email);
-    });
-})();
-</script>
-
-        <div id="content" class="content-container">
-        
-<div class="welcome-hero">
-    <div class="envelope">
-        <svg class="envelope-svg" viewBox="0 0 480 400" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M2 2 H478 V284 L240 364 L2 284 Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
-        </svg>
-        <div class="welcome-floating">
-            <span class="welcome-line">欢迎来到</span>
-            <span class="welcome-line">KIMBER'S WONDERLAND</span>
-        </div>
-        <a class="explore-btn" href="/tags/">EXPLORE</a>
-    </div>
-</div>
-
-        
-        </div>
-        <footer class="footer-mobile">
-	<div class="social-icons">
-        
-    <a class="social-icon" href="mailto:kimber_zheng@163.com" target="_blank" rel="noopener" title="Email">
-        <svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" fill="#ABABAB" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink">
-            <path d="M25.2794292,5.59128519 L14,16.8707144 L2.72057081,5.59128519 C3.06733103,5.30237414 3.51336915,5.12857603 4,5.12857603 L24,5.12857603 C24.4866308,5.12857603 24.932669,5.30237414 25.2794292,5.59128519 Z M25.9956978,6.99633695 C25.998551,7.04004843 26,7.08414302 26,7.12857603 L26,20.871424 C26,21.0798433 25.9681197,21.2808166 25.9089697,21.4697335 L18.7156355,14.2763993 L25.9956978,6.99633695 Z M24.9498374,22.6319215 C24.6672737,22.7846939 24.3437653,22.871424 24,22.871424 L4,22.871424 C3.5268522,22.871424 3.09207889,22.7071233 2.74962118,22.432463 L10.0950247,15.0870594 L13.9848068,18.9768415 L14.1878486,18.7737996 L14.2030419,18.7889929 L17.6549753,15.3370594 L24.9498374,22.6319215 Z M2.00810114,21.0526627 C2.00273908,20.9929669 2,20.9325153 2,20.871424 L2,7.12857603 C2,7.08414302 2.00144896,7.04004843 2.00430222,6.99633695 L9.03436454,14.0263993 L2.00810114,21.0526627 Z"></path>
-        </svg>
-    </a>
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-    
-    
-    <a class="social-icon" href="https://github.com/KimberZheng" target="_blank" rel="noopener" title="GitHub">
-        <svg width="28px" height="28px" viewBox="0 0 28 28" version="1.1" fill="#ABABAB" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink">
-            <path d="M13.9988029,1.32087331 C6.82105037,1.32087331 1,7.14112562 1,14.3212723 C1,20.0649109 4.72454649,24.9370678 9.89038951,26.6560892 C10.5408085,26.7757983 10.7778323,26.374374 10.7778323,26.0296121 C10.7778323,25.7215609 10.7666595,24.9035493 10.760275,23.8189856 C7.14426471,24.6042767 6.38131925,22.0760223 6.38131925,22.0760223 C5.78995672,20.5740732 4.93762853,20.1742451 4.93762853,20.1742451 C3.75729765,19.3682044 5.02701126,19.3841656 5.02701126,19.3841656 C6.33183953,19.4759425 7.01817121,20.7241085 7.01817121,20.7241085 C8.17775254,22.7104801 10.0611744,22.1366749 10.8017741,21.8038838 C10.919887,20.9643246 11.2558703,20.3913175 11.6269683,20.066507 C8.74038491,19.7385043 5.70536235,18.6228163 5.70536235,13.6413251 C5.70536235,12.2223743 6.21213051,11.0611968 7.04370914,10.1530044 C6.90963504,9.82420367 6.46351945,8.50181809 7.17139875,6.71256734 C7.17139875,6.71256734 8.26234691,6.36301702 10.7459099,8.04532771 C11.78259,7.75642995 12.8950858,7.61277914 14.000399,7.60719272 C15.1049142,7.61277914 16.2166119,7.75642995 17.2548881,8.04532771 C19.736855,6.36301702 20.8262071,6.71256734 20.8262071,6.71256734 C21.5356825,8.50181809 21.0895669,9.82420367 20.9562909,10.1530044 C21.7894656,11.0611968 22.2922435,12.2223743 22.2922435,13.6413251 C22.2922435,18.6355852 19.2524325,19.734514 16.3570705,20.0561322 C16.8231376,20.4575564 17.2389269,21.2508282 17.2389269,22.4638795 C17.2389269,24.2012564 17.2229657,25.603448 17.2229657,26.0296121 C17.2229657,26.3775663 17.4575954,26.7821827 18.116793,26.6552912 C23.2786458,24.9322794 27,20.0633148 27,14.3212723 C27,7.14112562 21.1789496,1.32087331 13.9988029,1.32087331"></path>
-        </svg>
-    </a>
-    
-
-    
-    
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    
-
-</div>
-
-
-
-	<script src="https://kimberzheng.github.io/js/main.min.a7205ef73b078c8daed6fe1b0826e8ba229ffabbb69d299d9446cf41f2c7d8aa.js" integrity="sha256-pyBe9zsHjI2u1v4bCCbouiKf+ru2nSmdlEbPQfLH2Ko=" crossorigin="anonymous"></script>
-</footer>
-
-    </body>
-</html>
+function page(){
+ const chapter=document.querySelector('section:target');
+ document.title=(chapter?chapter.querySelector('h1').textContent:'书架')+' · Kimber’s Wonderland';
+ window.scrollTo(0,0);
+}
+addEventListener('hashchange',page);addEventListener('load',page);
+</script></html>

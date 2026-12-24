@@ -200,7 +200,62 @@ section#travel{width:min(94vw,1350px);padding:20px 0 32px}
 <g fill="#a3ab95"><use href="#leaf" transform="translate(66 96) rotate(4)"/><use href="#leaf" transform="translate(113 74) rotate(-18)"/><use href="#leaf" transform="translate(87 157) rotate(-53)"/><use href="#leaf" transform="translate(139 114) rotate(28)"/></g>
 <path fill="url(#glaze)" d="M75 177H112C102 222 166 219 124 287Q94 293 63 287C24 221 85 222 75 177"/><ellipse cx="93.5" cy="177" rx="19" ry="2" fill="#978875"/></svg>
 </div><div class="wood"></div><p class="hint">轻点书脊，打开一册</p></div></main>
-<footer><span>© Kimber Zheng</span><span><a href="https://github.com/KimberZheng">GitHub</a><a href="/index.xml">RSS</a></span></footer>
+<footer><span id="signature" tabindex="0" role="button">© Kimber Zheng</span><span><a href="https://github.com/KimberZheng">GitHub</a><a href="/index.xml">RSS</a></span></footer>
+<style>
+#signature{touch-action:manipulation;user-select:none;-webkit-user-select:none;cursor:default;display:inline-flex;align-items:center;min-height:40px;margin:-10px 0}
+#door{width:min(340px,88vw);border:1px solid #cdc3b2;border-radius:7px;color:#474338;background:#faf7ef;box-shadow:0 18px 56px #3023152e;padding:24px}
+#door::backdrop{background:#28231e61}
+#door .top{display:flex;justify-content:space-between;align-items:center;font-size:20px;margin-bottom:14px}
+#door input{width:100%;background:#fffdf7;border:1px solid #a79c87;font-size:18px;padding:10px;border-radius:3px;color:inherit}
+#door button{cursor:pointer;border:none;background:none;color:inherit;font-size:22px}
+#door button[type=submit]{background:#5d6955;color:#fffdf5;width:100%;font-size:16px;padding:10px;border-radius:3px}
+#door output{display:block;font-size:14px;min-height:30px;padding-top:4px;color:#934e39}
+#door :focus-visible{outline:2px solid #86704e;outline-offset:3px}
+</style>
+<dialog id="door" aria-labelledby="keylabel">
+<form autocomplete="off" method="dialog">
+<div class="top"><label id="keylabel" for="pass">Key</label><button type="button" aria-label="关闭">×</button></div>
+<input type="password" id="pass" autofocus autocomplete="off" autocapitalize="none" spellcheck="false" maxlength="128" required>
+<output aria-live="polite"></output><button type="submit">进入</button>
+</form>
+</dialog>
+<script>
+(()=>{
+ const sig=document.getElementById('signature'),door=document.getElementById('door'),box=door.querySelector('input'),msg=door.querySelector('output'),submit=door.querySelector('[type=submit]');
+ let taps=0,timeout,serial=0;
+ sig.addEventListener('click',()=>{
+   clearTimeout(timeout);
+   if(++taps===3){taps=0;door.showModal();box.focus()}
+   else timeout=setTimeout(()=>taps=0,850)
+ });
+ sig.addEventListener('keydown',e=>{if(!e.repeat&&(e.key==='Enter'||e.key===' ')){e.preventDefault();sig.click()}});
+ door.querySelector('[type=button]').onclick=()=>door.close();
+ const clear=()=>{serial++;box.value='';msg.textContent='';submit.disabled=false};
+ door.onclose=clear;
+ window.addEventListener('pagehide',()=>{clear();door.close()});
+ door.querySelector('form').onsubmit=async e=>{
+   e.preventDefault();
+   if(submit.disabled)return;
+   if(!window.crypto?.subtle){msg.textContent='请使用 HTTPS 打开本站';return}
+   const attempt=++serial;
+   submit.disabled=true;msg.textContent='';
+   try{
+     const data=Uint8Array.from(atob('FMG9Euk6X1smEwsE7ctzok2BWjC2q2y0v6aVlVv6cmIshZterwhI1/Pe9lcZlC+TWwM/9RCz11DHANh+bg8Im6KhPg7rIpngsLwfpa0E1yW6WS0XYUEenemOZtZVYzFfuZhr+zEOXQ=='),v=>v.charCodeAt(0));
+     const base=await crypto.subtle.importKey('raw',new TextEncoder().encode(box.value),'PBKDF2',false,['deriveKey']);
+     const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:data.slice(0,16),iterations:600000,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+     const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv:data.slice(16,28)},key,data.slice(28));
+     if(serial!==attempt||!door.open)return;
+     const target=new URL(new TextDecoder().decode(bytes));
+     if(target.protocol!=='https:'||!target.hostname.endsWith('.chatgpt.site'))throw Error();
+     box.value='';door.close();location.assign(target.href)
+   }catch{
+     if(serial!==attempt||!door.open)return;
+     msg.textContent='Key 不正确，请重试';submit.disabled=false;box.value='';box.focus()
+   }
+ }
+})();
+</script>
+
 <script>
 function page(){
  const chapter=document.querySelector('section:target');

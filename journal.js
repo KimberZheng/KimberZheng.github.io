@@ -12,7 +12,7 @@ window.travelRecords = [
       121.38,
       28.37
     ],
-    "memory": "我的家在台州温岭。",
+    "memory": "",
     "photos": []
   },
   {
@@ -27,7 +27,7 @@ window.travelRecords = [
       120.24,
       29.71
     ],
-    "memory": "我来到海亮中学，参加强基计划考试。",
+    "memory": "",
     "photos": []
   },
   {
@@ -42,9 +42,8 @@ window.travelRecords = [
       120.16,
       30.27
     ],
-    "memory": "求医，和姐姐见个面。",
-    "photos": [],
-    "shared": "杭州、上海 · 此行合记"
+    "memory": "",
+    "photos": []
   },
   {
     "id": "stop-03",
@@ -58,9 +57,8 @@ window.travelRecords = [
       121.47,
       31.23
     ],
-    "memory": "求医，和姐姐见个面。",
-    "photos": [],
-    "shared": "杭州、上海 · 此行合记"
+    "memory": "",
+    "photos": []
   },
   {
     "id": "stop-04",
@@ -74,7 +72,7 @@ window.travelRecords = [
       116.41,
       39.9
     ],
-    "memory": "我来到北京，开启了大学生涯。",
+    "memory": "",
     "photos": []
   },
   {
@@ -296,7 +294,7 @@ window.travelRecords = [
       120.04,
       30.34
     ],
-    "memory": "这个暑假，我在西湖大学做暑期研究。",
+    "memory": "",
     "photos": []
   },
   {
@@ -341,7 +339,7 @@ window.travelRecords = [
       121.45,
       37.46
     ],
-    "memory": "我从烟台上船，去往大连。",
+    "memory": "",
     "photos": []
   },
   {
@@ -356,7 +354,7 @@ window.travelRecords = [
       121.61,
       38.91
     ],
-    "memory": "我从烟台坐船来到大连。",
+    "memory": "",
     "photos": []
   },
   {

@@ -169,6 +169,20 @@ section#travel{width:min(94vw,1350px);padding:20px 0 32px}
 }
 #travel .local iframe{width:round(down,100%,1px);height:round(down,clamp(370px,67vh,690px),1px)}
 @media(max-width:760px){#travel .local iframe{height:round(down,clamp(278px,47svh,440px),1px)}}
+
+#shelf .yan-play{position:absolute;left:5.6em;bottom:0;width:15.5em;min-height:44px;display:flex;align-items:flex-end;justify-content:center;z-index:2;border-radius:1.5em;touch-action:manipulation}
+.yan-play svg{display:block;width:100%;height:auto;filter:drop-shadow(.3em .2em .26em #422e2240)}
+.yan-play::after{content:"燕园漫游 ↗";position:absolute;bottom:105%;left:50%;transform:translateX(-50%);font-size:13px;letter-spacing:.12em;white-space:nowrap;color:#534b40;background:#fffaf0;padding:4px 9px;border-radius:5px;box-shadow:0 2px 8px #554d4520;pointer-events:none;opacity:0}
+.yan-play:is(:hover,:focus-visible)::after{opacity:1}
+.yan-play:is(:hover,:focus-visible) .yan-lcd{filter:brightness(1.18)}
+@media(prefers-reduced-motion:no-preference){
+ .yan-play svg,.yan-play::after{transition:transform .22s,opacity .22s}
+ .yan-play:is(:hover,:focus-visible) svg{transform:translateY(-.4em) rotate(-2deg)}
+}
+@media(max-width:760px){
+ #shelf .yan-play{left:1em;width:12.6em}
+ #shelf .scene:has(.drama) .yan-play{left:auto;right:3em;bottom:37em}
+}
 </style>
 <header><a href="#shelf">Kimber&apos;s Wonderland</a><nav><a href="#shelf">书架</a><a href="mailto:kimber_zheng@163.com">联系</a></nav></header>
 <main><section id="modern" class="modern"><a class="back" href="#shelf">← 返回书架</a><div>卷 Ⅰ　 /　 目录</div><h1>近代物理实验Ⅰ报告</h1><ol><li><a href="/modern-physics-1/HeNe激光放电条件.pdf"><i>01</i><span>HeNe激光放电条件</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/塞曼效应.pdf"><i>02</i><span>塞曼效应</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/康普顿散射.pdf"><i>03</i><span>康普顿散射</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/核磁共振实验报告.pdf"><i>04</i><span>核磁共振实验报告</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/磁光克尔效应.pdf"><i>05</i><span>磁光克尔效应</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/约瑟夫森效应实验报告.pdf"><i>06</i><span>约瑟夫森效应实验报告</span><b>PDF ↗</b></a></li><li><a href="/modern-physics-1/非线性热对流斑图.pdf"><i>07</i><span>非线性热对流斑图</span><b>PDF ↗</b></a></li></ol></section><section id="physics" class="physics"><a class="back" href="#shelf">← 返回书架</a><div>卷 Ⅱ　 /　 目录</div><h1>普通物理实验报告</h1><ol><li><a href="/experiment/fano.pdf"><i>01</i><span>fano共振</span><b>PDF ↗</b></a></li><li><a href="/experiment/介质中声速的测量.pdf"><i>02</i><span>介质中声速的测量</span><b>PDF ↗</b></a></li><li><a href="/experiment/光源的时间相干性.pdf"><i>03</i><span>光源的时间相干性</span><b>PDF ↗</b></a></li><li><a href="/experiment/二〇二四年 10月 (2).pdf"><i>04</i><span>杨氏模量</span><b>PDF ↗</b></a></li><li><a href="/experiment/用示波器观测磁滞回线zr.pdf"><i>05</i><span>用示波器观测磁滞回线</span><b>PDF ↗</b></a></li><li><a href="/experiment/直流电桥.pdf"><i>06</i><span>直流电桥</span><b>PDF ↗</b></a></li><li><a href="/experiment/高温.pdf"><i>07</i><span>超导</span><b>PDF ↗</b></a></li><li><a href="/experiment/迈克尔逊干涉仪 实验报告.pdf"><i>08</i><span>迈克尔逊干涉仪</span><b>PDF ↗</b></a></li></ol></section><section id="essays" class="essays"><a class="back" href="#shelf">← 返回书架</a><div>卷 Ⅲ　 /　 目录</div><h1>随笔</h1><ol><li><a href="https://zhuanlan.zhihu.com/p/2086912364390237449"><i>01</i><span>狭义相对论的公式总结</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/2073002840767849440"><i>02</i><span>劳森判据入门</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/2035042714438386722"><i>03</i><span>超表面折叠透镜</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/2020161092060497057"><i>04</i><span>引力波的基本概念、测量技术（通俗易懂版）</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1983534036279387013"><i>05</i><span>自旋玻璃 与 帕里西的贡献（通俗易懂版）</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1978793830259110904"><i>06</i><span>AMSNet : 根据电路生成网表</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1978873889460347380"><i>07</i><span>环形振荡器：为何必须是三级及以上奇数级与非门？</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1971573506375410696"><i>08</i><span>静磁场中的镜像法</span><b>知乎 ↗</b></a></li><li><a href="https://zhuanlan.zhihu.com/p/1970805876618167471"><i>09</i><span>MPlib 构建Pybullet的panda失败 解决方法</span><b>知乎 ↗</b></a></li></ol></section>
@@ -192,6 +206,31 @@ section#travel{width:min(94vw,1350px);padding:20px 0 32px}
 <div id="shelf"><h1 lang="en">BOOKSHELF</h1>
 <div class="scene"><a class="book modern" href="#modern" aria-label="近代物理实验Ⅰ报告，7篇"><span>近代物理实验Ⅰ报告</span><svg viewBox="-21 -21 42 42" fill="none" stroke="currentColor" aria-hidden="true"><ellipse rx="18" ry="7"/><ellipse rx="18" ry="7" transform="rotate(60)"/><ellipse rx="18" ry="7" transform="rotate(-60)"/><circle r="2" fill="currentColor"/></svg><small>Ⅰ</small></a><a class="book physics" href="#physics" aria-label="普通物理实验报告，8篇"><span>普通物理实验报告</span><svg viewBox="-21 -21 42 42" fill="none" stroke="currentColor" aria-hidden="true"><path d="M-18 7L0 -15L16 12H-16L-18 7M-20 0L-6 -3L9 0L20 -5M9 0L20 2M9 0L19 8"/></svg><small>Ⅱ</small></a><a class="book essays" href="#essays" aria-label="随笔，9篇"><span>随笔</span><svg viewBox="-21 -21 42 42" fill="none" stroke="currentColor" aria-hidden="true"><path d="M-13 17Q-4 2 14 -16M-9 10Q-16 -10 15 -17Q13 0 7 2L1 2L4 4Q0 9 -9 10"/></svg><small>Ⅲ</small></a>
 <a class="book travel" href="#travel" aria-label="行万里路，旅行地球仪"><span>行万里路</span><svg viewBox="-22 -22 44 44" fill="none" stroke="currentColor" aria-hidden="true"><circle r="16"/><circle r="13" stroke-dasharray="1 3"/><path d="M0 -21V-15M0 21V15M-21 0H-15M21 0H15M-7 10L-3 -3L7 -10L3 3Z"/><path fill="currentColor" d="M-3 -3L7 -10L3 3Z"/></svg><small>Ⅳ</small></a>
+<a class="yan-play" href="https://yan-garden-walk-7293.leanorchid32.chatgpt.site" target="_blank" rel="noopener noreferrer" aria-label="打开游戏《燕园漫游》（新标签页，仅限本人访问）">
+<svg viewBox="0 0 160 79" aria-hidden="true">
+ <rect x="14" y="3" width="26" height="6" rx="3" fill="#514d47"/><rect x="120" y="3" width="26" height="6" rx="3" fill="#514d47"/>
+ <rect x="1" y="6" width="158" height="72" rx="16" fill="#8e8172" stroke="#625c53" stroke-width="1.6"/>
+ <rect x="1" y="5" width="158" height="68" rx="15" fill="#dbd1bc" stroke="#75695c" stroke-width="1.5"/>
+ <path d="M7 17Q9 8 20 8H140Q151 8 153 17" fill="none" stroke="#fff6df" stroke-width="2"/>
+ <rect x="37" y="10" width="86" height="58" rx="6" fill="#353e40"/>
+ <g class="yan-lcd" shape-rendering="crispEdges" transform="translate(42 15)">
+ <path fill="#9cc5cf" d="M0 0h76v48H0z"/>
+ <path fill="#ffedb5" d="M14 6h8v2h2v8h-2v2h-8v-2h-2V8h2z"/>
+ <path fill="#e9eddd" d="M25 12h6V9h8v3h5v2H25zM0 5h7v2H0z"/>
+ <path fill="#687e67" d="M0 24h9v4h10v-6h6v5h10v-4h6v5h19v-6h7v3h9v14H0z"/>
+ <path fill="#b57749" d="M49 14h6v9h2v13H47V23h2z"/>
+ <path fill="#49443b" d="M51 3h2v5h2v2h3v2H46v-2h3V8h2zM46 14h12v2H46zM45 18h14v2H45zM45 22h14v2H45zM44 26h16v2H44zM43 30h18v2H43zM51 32h2v4h-2z"/>
+ <path fill="#d69e4f" d="M3 15h8v4h4v12H0V20h3zM64 22h9v4h3v7H61v-7h3z"/>
+ <path fill="#394e41" d="M0 30h8v3h7v-5h7v4h5v-3h7v5h12v2h13v-4h7v-3h10v10H0z"/>
+ <path fill="#6698a5" d="M0 37h76v11H0z"/><path fill="#ebd7a6" d="M5 39h15v2H5zM21 43h8v2h-8zM44 39h16v1H44zM47 42h10v2H47zM50 46h4v1h-4zM64 44h8v1h-8z"/>
+ </g>
+ <path d="M15 24h10v9h9v10h-9v9H15v-9H6V33h9z" fill="#343d41" stroke="#272827" stroke-linejoin="round" stroke-width="2"/>
+ <circle cx="20" cy="38" r="3.5" fill="#242c2f"/>
+ <g fill="#a24f47" stroke="#733e37" stroke-width="1.6"><circle cx="134" cy="44" r="6.4"/><circle cx="147" cy="32" r="6.4"/></g>
+ <path d="M132 41h4m9-12h4" stroke="#d99882" stroke-width="2" stroke-linecap="round"/>
+ <path d="M130 61l3-6m2 6 3-6m2 6 3-6m2 6 3-6" stroke="#998c79" stroke-width="2" stroke-linecap="round"/>
+ <circle cx="18" cy="16" r="2.3" fill="#74935f"/>
+</svg></a>
 <svg class="plant" viewBox="0 0 180 290" aria-hidden="true">
 <defs><linearGradient id="glaze"><stop stop-color="#b8aa95"/><stop offset=".25" stop-color="#e4dbca"/><stop offset=".6" stop-color="#d9cebb"/><stop offset="1" stop-color="#a79a84"/></linearGradient>
 <path id="leaf" d="M0 0Q-15 -23 3 -44Q12 -13 0 0"/></defs>

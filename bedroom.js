@@ -139,7 +139,7 @@ body:has(#shelf[data-mode=dark]):not(:has(section:target)) :is(header,footer,nav
 #shelf .desk-globe:focus-visible{outline:2px dashed #986941;outline-offset:2px}
 #shelf .desk-globe:hover{background:radial-gradient(ellipse at 50% 40%,#fff6be42,transparent 68%)}
 #shelf[data-mode=dark] .desk-globe:focus-visible{outline-color:#ffe7b2}
-body:not(:has(section:target)){background:#fdfcfa;color:#111}
+body:not(:has(section:target)){background:#faf5e8;color:#111}
 body:not(:has(section:target)):has(#shelf:not([data-mode=dark])) :is(.shortcuts,.room-strip,header,footer){color:#161616}
 #shelf .stack{left:72.9%;width:9.9%;bottom:69.67%;height:11.8%}
 #shelf .stack:has(.drama){left:69.6%;width:16.5%}
@@ -168,6 +168,24 @@ body:not(:has(section:target)):has(#shelf:not([data-mode=dark])) :is(.shortcuts,
 #shelf .roomart.mountains{inset:9.5541% auto auto 19.7605%;width:12.2156%;height:14.4374%;clip-path:inset(41% 1% 16% 1%);display:none}
 #shelf .winter .mountains{display:block}
 #shelf .porcelains .monkey{pointer-events:none}
+/* Warm paper and the three panes of the window. */
+#shelf .scene{background:#faf5e8}
+#shelf .roomart,#shelf .fabric{mix-blend-mode:multiply}
+#shelf .mountains{mix-blend-mode:normal}
+#shelf .glass{clip-path:polygon(20.6% 2%,38.5% 2.9%,38.5% 20.8%,32% 20.8%,31.9% 19.6%,29.2% 17.6%,28% 18.4%,24.9% 16.45%,19.7% 19.8%,16.6% 21.4%,19.8% 10%);mix-blend-mode:multiply}
+#shelf .glass:before,#shelf .glass:after,#shelf .glass i{left:16%;width:23%}
+#shelf .glass:before{background:linear-gradient(#94c9ed,#e4f4fd 67%,#fff)}
+#shelf .glass.dawn:before{background:linear-gradient(#cad7ed,#ffe6bb 40%,#fdcb87 68%,#fff)}
+#shelf .glass.sunset:before,#shelf .glass.afterglow:before{background:linear-gradient(#a9abda,#f5bfd1 32%,#ffba7c 65%,#fff)}
+#shelf .glass:is(.rain,.snow,.cloud,.fog):before{background:linear-gradient(#8b9cb1,#e1e8ed 60%,white)}
+#shelf .glass:is(.stars,.twilight){mix-blend-mode:normal}
+#shelf .glass.twilight:before{background:linear-gradient(#192443dc,#435272bd)}
+#shelf .glass.stars:before{background:linear-gradient(#111d41e6,#324775ca);opacity:1}
+#shelf .glass.clear:not(.stars):after,#shelf .glass.partly:not(.stars):after{background:radial-gradient(circle at var(--sun-x) var(--sun-y),#fff3b1 0 .84cqw,#ffd575 .86cqw .96cqw,transparent 1cqw)}
+#shelf .glass.partly i,#shelf .glass.cloud i{background:radial-gradient(ellipse 9% 4% at 47% 36%,#fffc 96%,transparent),radial-gradient(ellipse 5% 7% at 46% 33%,#fffc 97%,transparent),radial-gradient(ellipse 12% 4% at 83% 21%,#fffc 96%,transparent),radial-gradient(ellipse 6% 7% at 82% 18%,#fffc 97%,transparent)}
+#shelf .glass.twilight i{opacity:.36}
+#shelf .glass.stars:after{background-position:var(--star-offset) 0,0 0,20% 0}
+#shelf .roomart.mountains{mask-image:linear-gradient(transparent 40%,black 48%,black 74%,transparent 84%)}
 #gallery,#records{--c:#756656;width:min(88vw,790px)}
 :is(#gallery,#records) .cover{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;margin:44px auto 30px}
 .cover>img{width:145px;filter:drop-shadow(2px 4px 5px #3b241332)}
@@ -249,7 +267,13 @@ const minute=t=>Number(t.slice(11,13))*60+Number(t.slice(14,16));
 function paint(){
  const date=new Date(Date.now()+28800000);scene.classList.toggle('winter',[11,0,1].includes(date.getUTCMonth()));const m=date.getUTCHours()*60+date.getUTCMinutes(),day=date.toISOString().slice(0,10);
  const valid=report?.date===day&&Date.now()-report.at<90*60000;
- const rise=valid?report.rise:390,set=valid?report.set:1080;
+ const dayOfYear=(Date.parse(day)-Date.UTC(date.getUTCFullYear(),0,1))/86400000;
+ const season=Math.cos(2*Math.PI*(dayOfYear-172)/365.24);
+ const rise=valid?report.rise:374-87*season,set=valid?report.set:1099+87*season;
+ const progress=Math.max(0,Math.min(1,(m-rise)/(set-rise)));
+ glass.style.setProperty('--sun-x',(29+42*progress)+'%');
+ glass.style.setProperty('--sun-y',(49-31*Math.sin(Math.PI*progress))+'%');
+ glass.style.setProperty('--star-offset',(dayOfYear%23)*.33+'cqw');
  const code=valid?report.code:-1;
  const phase=m<rise-30||m>=set+40?'夜晚':m<Math.min(600,rise+145)?'清晨':m>=set-48?'黄昏':m<720?'上午':'午后';
  const snow=[71,73,75,77,85,86].includes(code),rain=code>=51&&!snow;
@@ -257,7 +281,7 @@ function paint(){
  const clear=code<3;
  const dark=override?override==='dark':phase==='夜晚';
  shelf.dataset.mode=dark?'dark':'light';shelf.dataset.phase=phase;shelf.dataset.clear=clear?'yes':'no';
- glass.className='glass '+(snow?'snow':rain?'rain':code>=45?'fog':code===3?'cloud':'clear')+' '+(phase==='夜晚'?(clear?'stars':'twilight'):phase==='黄昏'?(clear?'sunset':'afterglow'):phase==='清晨'&&clear?'dawn':'');
+ glass.className='glass '+(snow?'snow':rain?'rain':code>=45?'fog':code===3?'cloud':code===2?'partly':'clear')+' '+(phase==='夜晚'?(clear?'stars':'twilight'):phase==='黄昏'?(clear?'sunset':'afterglow'):phase==='清晨'&&clear?'dawn':'');
  lamp.setAttribute('aria-label',dark?'关灯 · 切至明亮':'开灯 · 切至暗色');
  lamp.setAttribute('aria-pressed',String(dark));
  info.firstChild.textContent=['北京',phase,weather].filter(Boolean).join(' · ');
@@ -274,7 +298,7 @@ async function update(){
  if(!res.ok)return;
  const {current,daily}=await res.json();
  const rise=minute(daily.sunrise[0]),set=minute(daily.sunset[0]);
- if(!(rise<set)||!Number.isInteger(current.weather_code))return;
+ if(!(rise<set)||daily.time[0]!==current.time.slice(0,10)||!Number.isInteger(current.weather_code))return;
  report={rise,set,date:daily.time[0],time:current.time,code:current.weather_code,at:Date.now()};
  paint();localStorage.setItem(key,JSON.stringify(report));
  }catch{}

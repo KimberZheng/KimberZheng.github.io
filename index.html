@@ -535,6 +535,7 @@ body>header#mast{backdrop-filter:none;display:flex;position:sticky;top:0;min-hei
      if(serial!==attempt||!door.open)return;
      const target=new URL(new TextDecoder().decode(bytes));
      if(target.protocol!=='https:'||!target.hostname.endsWith('.chatgpt.site'))throw Error();
+     if(['#gallery','#records'].includes(location.hash))target.hash=location.hash;
      if(location.hash==='#travel'){
       target.hash='travel';
       const current=document.querySelector('#travel .current')?.textContent;
@@ -768,4 +769,15 @@ DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
 -->
-<script defer src="journal.js?v=places1"></script><script defer src="world.js"></script><script defer src="globe.js?v=places1"></script><script src="bedroom.js?v=sky9"></script></html>
+<script defer src="journal.js?v=places1"></script><script defer src="world.js"></script><script defer src="globe.js?v=places1"></script><script src="bedroom.js?v=sky9"></script><style>
+.folio .cover button.unlockCollection{padding:11px 24px;border:1px solid #7c806d;border-radius:32px;background:#faf6eb;font:17px var(--song);color:#504e43;cursor:pointer}
+.folio .cover button.unlockCollection:hover{background:#eae5d5}
+</style><script>
+for(const [id,label] of [['gallery','打开私人相册'],['records','打开私人唱片墙']]){
+ const c=document.querySelector('#'+id+' .cover');
+ if(!c)continue;
+ c.querySelector('p')?.remove();
+ const b=document.createElement('button');b.type='button';b.textContent=label+' ↗';b.className='unlockCollection';
+ b.onclick=()=>document.querySelector('#privateEdit').click();c.append(b);
+}
+</script></html>
